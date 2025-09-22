@@ -6,7 +6,7 @@ document.getElementById("encryptBtn").addEventListener("click", async () => {
   }
 
   try {
-    const response = await fetch("http://localhost:3000/encrypt", {
+    const response = await fetch("https://back-end-encrypt-dados.vercel.app/", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ data })
